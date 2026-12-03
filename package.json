@@ -1,0 +1,16 @@
+{
+  "name": "chi-doan-ba-lang",
+  "version": "1.4.58",
+  "private": true,
+  "description": "Website Chi đoàn thôn Ba Lăng V1458 – hoàn thiện thao tác quản lý Passkey",
+  "scripts": {
+    "start": "node server/server.js",
+    "check": "node --check server/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "14.1.0"
+  }
+}

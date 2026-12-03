@@ -1,0 +1,9 @@
+# Do not publish private runtime data or secrets
+.env
+.env.*
+!.env.example
+server/data/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
